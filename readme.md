@@ -23,7 +23,7 @@ Senior Platform Engineer with 10+ years building and operating production cloud 
 
 ---
 
-📍 Seattle, WA  |  🔐 U.S. Citizen with Active SECRET Security Clearance
+📍 Seattle, WA  |  🇺🇸 U.S. Citizen
 
 ---
 
